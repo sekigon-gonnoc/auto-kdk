@@ -1,6 +1,6 @@
 # トラックパッド
 
-直径30mmまたは40mmの円形トラックパッドまたは任意サイズの矩形トラックパッドを配置できます。[サンプル](../sample/17key-col-staggered-trackpad-glp3.json)
+直径30mmまたは40mmの円形トラックパッドまたは任意サイズの矩形トラックパッド(最大76x70mm)を配置できます。[サンプル](../sample/17key-col-staggered-trackpad-glp3.json)
 
 ## 円形トラックパッドの場合
 
